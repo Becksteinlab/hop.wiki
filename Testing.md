@@ -10,7 +10,7 @@ I ran the three scripts on relatively simple input, a [MD simulation of apo I-FA
 #!/bin/bash
 
 # get test data from https://www.dropbox.com/sh/jp1n4zc7q5nxvzf/AABrM8iEypZE-g2gOFfOgahRa?dl=0 
-# see https://github.com/Becksteinlab/hop/issues/11
+# see https://github.com/Becksteinlab/hop/wiki/Testing#manual-tests
 
 TESTDIR=analysis
 
