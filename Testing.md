@@ -21,7 +21,8 @@ I ran the three scripts on relatively simple input, a [MD simulation of apo I-FA
 ```bash
 #!/bin/bash
 
-# get test data from https://www.dropbox.com/sh/jp1n4zc7q5nxvzf/AABrM8iEypZE-g2gOFfOgahRa?dl=0 
+# get test data from https://doi.org/10.6084/m9.figshare.7058030
+# or https://www.dropbox.com/sh/jp1n4zc7q5nxvzf/AABrM8iEypZE-g2gOFfOgahRa?dl=0 
 # see https://github.com/Becksteinlab/hop/wiki/Testing#manual-tests
 
 TESTDIR=analysis
