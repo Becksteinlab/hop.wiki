@@ -5,7 +5,19 @@ We are working towards automated unit and integration tests (see issue [#2](http
 
 (see [#11](https://github.com/Becksteinlab/hop/issues/11#issuecomment-222013633))
 
-I ran the three scripts on relatively simple input, a [MD simulation of apo I-FABP](https://www.dropbox.com/sh/jp1n4zc7q5nxvzf/AABrM8iEypZE-g2gOFfOgahRa?dl=0 ), using [HOP_TESTRUN.sh](https://gist.github.com/orbeckst/5d1bf60a5b20f1cf14de4f631714c376):
+## Data files
+I dumped the testing trajectory to figshare: [Molecular dynamics trajectory of I-FABP for testing and benchmarking solvent dynamics analysis](https://figshare.com/articles/Molecular_dynamics_trajectory_of_I-FABP_for_testing_and_benchmarking_solvent_dynamics_analysis/7058030); will also have DOI [10.6084/m9.figshare.7058030](https://doi.org/10.6084/m9.figshare.7058030).
+
+The test data are too big (75 MB) to be included in the repo but you can download them from https://figshare.com/articles/Molecular_dynamics_trajectory_of_I-FABP_for_testing_and_benchmarking_solvent_dynamics_analysis/7058030 with the commands
+```
+curl -L https://ndownloader.figshare.com/articles/7058030/versions/1 --output files.zip
+unzip files.zip
+```
+(For proper tests we could just take the first few frames.)
+
+## Test script
+
+I ran the three scripts on relatively simple input, a [MD simulation of apo I-FABP](https://figshare.com/articles/Molecular_dynamics_trajectory_of_I-FABP_for_testing_and_benchmarking_solvent_dynamics_analysis/7058030), using [HOP_TESTRUN.sh](https://gist.github.com/orbeckst/5d1bf60a5b20f1cf14de4f631714c376):
 ```bash
 #!/bin/bash
 
@@ -31,7 +43,7 @@ hop-generate-hopgraph.py  -s ${TESTDIR}/hoptraj.psf -f ${TESTDIR}/hoptraj.dcd \
 
 ```
 
-The test data are too big (75 MB) to be included in the repo but you can download them from https://www.dropbox.com/sh/jp1n4zc7q5nxvzf/AABrM8iEypZE-g2gOFfOgahRa?dl=0 (For proper tests we could just take the first few frames.)
+## Results
 
 The output generally looks ok (see image below) but we need to check the numerical values for the hopping rates (in `analysis/rates.txt`).
 
